@@ -1,0 +1,1 @@
+# mavelo-launcher-releases
