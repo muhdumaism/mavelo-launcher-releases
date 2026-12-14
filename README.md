@@ -13,10 +13,15 @@ A launcher for Minecraft: Java Edition on Windows. It keeps each way you play in
 
 ## What it does
 
-- **Instances.** Separate game folders, each pinned to a Minecraft version and a loader (Vanilla, Fabric or Quilt), with tabs for content, files, worlds and logs.
+- **Instances.** Separate game folders, each pinned to a Minecraft version and a loader (Vanilla, Fabric, Quilt, Forge or NeoForge), with tabs for content, files, worlds, screenshots and logs.
 - **Mods and modpacks.** Browse Modrinth inside the launcher and install modpacks, mods, resource packs and shaders. Mods that others need are added for you, and nothing is installed twice.
 - **Content updates.** See what an instance has, by its real name and version, and update one file or all of them.
+- **Sharing.** Save an instance as one pack file a friend can open, and open pack files yourself.
+- **Servers.** Keep a list of servers, see which are online and how many are playing, and join one with a click.
+- **Worlds and screenshots.** Back up worlds by hand or before every launch and restore them, and look through, copy or delete your screenshots.
+- **Crash help.** When the game stops with an error, the launcher says in plain words what went wrong and which mod is the likely cause.
 - **Skins.** Keep a library of skins with a 3D preview and choose the one your profile wears on your computer.
+- **Cosmetics.** New in 0.1.7. A cape, wings, a halo and a top hat that other Mavelo players see on you, and a Mavelo mark beside the names of players who use the launcher. You get them with coins earned by playing. For now they show in Fabric instances of Minecraft 26.4.
 - **Java.** The Java each Minecraft version needs is downloaded for you.
 - **Discord.** Shows the instance you are playing as your Discord activity.
 - **Updates.** The launcher checks for a new version when it starts and installs it from inside the app.
@@ -38,9 +43,11 @@ You only download the installer once. When a newer version is out, the top of th
 ## Good to know
 
 - **Accounts.** Microsoft sign-in is not available yet. For now the launcher uses offline profiles, which play singleplayer, LAN worlds and servers that run in offline mode.
+- **Mavelo account.** Optional, and only for coins and cosmetics. Create it on the Accounts page with an email and a password. It is separate from your Minecraft account. There is no password reset by email yet, so keep the password somewhere safe.
 - **Where your games live.** Instances, worlds and downloads are kept apart from the program. Move them to another drive under **Settings, Resources, Data folder**.
-- **Privacy.** No analytics and no telemetry. The launcher talks to Mojang, Fabric, Quilt, Modrinth and this page, only to download what you ask for and to look for updates.
-- **Not supported yet.** Forge and NeoForge, and systems other than Windows.
+- **Privacy.** No analytics and no telemetry. The launcher talks to Mojang, Fabric, Quilt, Forge, NeoForge, Modrinth and this page, only to download what you ask for and to look for updates, and to the servers on your Servers page to show their status. If you make a Mavelo account, Mavelo's server keeps its email, coins and cosmetics; while you play signed in, the launcher tells that server once a minute that your player is in a game, and the game sends it the IDs of the players around you to find out which of them use Mavelo. Switch this off under **Settings, Features**, or delete the account on the Accounts page. If your network cannot find a download server, it asks Cloudflare's or Google's public lookup service for the address.
+- **Forge and NeoForge.** New in 0.1.6. Setting one up takes a minute or two the first time an instance starts. If it fails, please open an issue.
+- **Not supported yet.** Systems other than Windows.
 
 ## Problems and requests
 
