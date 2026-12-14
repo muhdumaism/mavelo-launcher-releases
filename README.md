@@ -21,7 +21,7 @@ A launcher for Minecraft: Java Edition on Windows. It keeps each way you play in
 - **Worlds and screenshots.** Back up worlds by hand or before every launch and restore them, and look through, copy or delete your screenshots.
 - **Crash help.** When the game stops with an error, the launcher says in plain words what went wrong and which mod is the likely cause.
 - **Skins.** Keep a library of skins with a 3D preview and choose the one your profile wears on your computer.
-- **Cosmetics.** New in 0.1.7. A cape, wings, a halo and a top hat that other Mavelo players see on you, and a Mavelo mark beside the names of players who use the launcher. You get them with coins earned by playing. For now they show in Fabric instances of Minecraft 26.4.
+- **Cosmetics.** A cape, wings, a halo and a top hat that other Mavelo players see on you, and a Mavelo mark beside the names of players who use the launcher. You get them with coins earned by playing. They show in Fabric instances of Minecraft 1.21.11 and 26.1 to 26.4, modpacks included (0.1.8 added every version before 26.4).
 - **Java.** The Java each Minecraft version needs is downloaded for you.
 - **Discord.** Shows the instance you are playing as your Discord activity.
 - **Updates.** The launcher checks for a new version when it starts and installs it from inside the app.
